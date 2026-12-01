@@ -1,0 +1,17 @@
+/build*/
+/out/
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+log-*.txt
+pomiary_czasu.csv
+CMakeUserPresets.json
+__pycache__/
